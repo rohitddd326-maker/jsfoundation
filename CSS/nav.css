@@ -1,0 +1,10 @@
+img{
+    width: 40px;
+    position: relative;
+    left: 4px;
+    top: 10px;
+    padding: 8px;
+}
+.home{
+    padding: 30px;
+}
